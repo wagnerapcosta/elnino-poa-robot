@@ -32,7 +32,7 @@
       }
     },
     "municipal:1": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
@@ -60,7 +60,7 @@
       }
     },
     "municipal:14": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
@@ -74,7 +74,7 @@
       }
     },
     "municipal:16": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
@@ -88,7 +88,7 @@
       }
     },
     "municipal:17": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
@@ -102,7 +102,7 @@
       }
     },
     "municipal:2": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
@@ -116,7 +116,7 @@
       }
     },
     "municipal:3": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
@@ -130,7 +130,7 @@
       }
     },
     "municipal:5": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-01T07:44:24.194123-03:00",
       "signature": {
         "description_sha256": "edc8044b40d7fbb940fb6dcaebe7ae117a5fd43876ede1ef9cf7b45842e0f952",
