@@ -144,7 +144,7 @@
       }
     },
     "rain": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-06T17:19:33.857996-03:00",
       "signature": {
         "kind": "primary",
