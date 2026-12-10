@@ -5,13 +5,13 @@
   "events": {
     "enso": {
       "active": true,
-      "last_sent": "2026-11-24T12:41:56.033783-03:00",
+      "last_sent": "2026-12-10T13:05:17.159369-03:00",
       "signature": {
-        "issued": "2026-11-12",
+        "issued": "2026-12-10",
         "outlook": {
-          "season": "DJF",
-          "season_start_year": 2026,
-          "strong_pct": 98
+          "season": "JFM",
+          "season_start_year": 2027,
+          "strong_pct": 81
         },
         "status": "El Niño ativo"
       }
