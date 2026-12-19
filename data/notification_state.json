@@ -145,12 +145,12 @@
     },
     "rain": {
       "active": true,
-      "last_sent": "2026-12-18T23:22:50.392994-03:00",
+      "last_sent": "2026-12-19T04:06:51.071306-03:00",
       "signature": {
         "kind": "primary",
         "level": "laranja",
         "metrics": {
-          "rain": 35.5
+          "rain": 23.9
         }
       }
     }
