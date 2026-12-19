@@ -20,13 +20,13 @@
     },
     "general": {
       "active": true,
-      "last_sent": "2026-12-15T03:54:04.115298-03:00",
+      "last_sent": "2026-12-19T12:06:07.443018-03:00",
       "signature": {
-        "level": "verde",
+        "level": "amarelo",
         "metrics": {
-          "gust": 41.0,
-          "p24": 9.9,
-          "p72": 21.3
+          "gust": 49.3,
+          "p24": 25.1,
+          "p72": 62.60000000000001
         },
         "rain_only": false
       }
