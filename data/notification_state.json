@@ -32,7 +32,7 @@
       }
     },
     "municipal:1": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
@@ -74,7 +74,7 @@
       }
     },
     "municipal:16": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
@@ -88,7 +88,7 @@
       }
     },
     "municipal:17": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
@@ -102,7 +102,7 @@
       }
     },
     "municipal:2": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
@@ -130,7 +130,7 @@
       }
     },
     "municipal:5": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
