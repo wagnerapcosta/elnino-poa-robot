@@ -60,7 +60,7 @@
       }
     },
     "municipal:14": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "99da65687066139d8d1caad2a5e7e3b62b51e51f2a01e3d2cd71020ee9959729",
@@ -116,7 +116,7 @@
       }
     },
     "municipal:3": {
-      "active": true,
+      "active": false,
       "last_sent": "2026-12-23T10:32:41.996419-03:00",
       "signature": {
         "description_sha256": "99da65687066139d8d1caad2a5e7e3b62b51e51f2a01e3d2cd71020ee9959729",
