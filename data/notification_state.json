@@ -32,14 +32,14 @@
       }
     },
     "municipal:1": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
-        "end": "2026-12-24T23:00:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "humaitá/navegantes",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
@@ -60,84 +60,84 @@
       }
     },
     "municipal:14": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "99da65687066139d8d1caad2a5e7e3b62b51e51f2a01e3d2cd71020ee9959729",
-        "end": "2026-12-24T23:10:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "eixo baltazar",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
       }
     },
     "municipal:16": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
-        "end": "2026-12-24T23:00:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "centro",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
       }
     },
     "municipal:17": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
-        "end": "2026-12-24T23:00:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "ilhas",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
       }
     },
     "municipal:2": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
-        "end": "2026-12-24T23:00:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "noroeste",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
       }
     },
     "municipal:3": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "99da65687066139d8d1caad2a5e7e3b62b51e51f2a01e3d2cd71020ee9959729",
-        "end": "2026-12-24T23:10:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "leste",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
       }
     },
     "municipal:5": {
-      "active": false,
-      "last_sent": "2026-12-23T10:32:41.996419-03:00",
+      "active": true,
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
-        "description_sha256": "c8f9b1380d80efeb034eb6e75bf1bdf7bf4234ebf16aa751de15b47646d4ffaf",
-        "end": "2026-12-24T23:00:00+00:00",
-        "level": "high_risk",
+        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "end": "2026-12-31T02:50:00+00:00",
+        "level": "attention_notice",
         "region": "norte",
-        "start": "2026-12-24T16:00:00+00:00",
+        "start": "2026-12-30T18:00:00+00:00",
         "types": [
           "tempestade – chuvas intensas"
         ]
@@ -145,12 +145,12 @@
     },
     "rain": {
       "active": true,
-      "last_sent": "2026-12-28T11:19:18.829965-03:00",
+      "last_sent": "2026-12-28T15:20:42.436474-03:00",
       "signature": {
         "kind": "primary",
         "level": "laranja",
         "metrics": {
-          "rain": 20.0
+          "rain": 26.5
         }
       }
     }
