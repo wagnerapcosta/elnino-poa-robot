@@ -33,11 +33,11 @@
     },
     "municipal:1": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "humaitá/navegantes",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
@@ -61,11 +61,11 @@
     },
     "municipal:14": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "eixo baltazar",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
@@ -75,11 +75,11 @@
     },
     "municipal:16": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "centro",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
@@ -89,11 +89,11 @@
     },
     "municipal:17": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "ilhas",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
@@ -103,11 +103,11 @@
     },
     "municipal:2": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "noroeste",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
@@ -117,11 +117,11 @@
     },
     "municipal:3": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "leste",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
@@ -131,11 +131,11 @@
     },
     "municipal:5": {
       "active": true,
-      "last_sent": "2026-12-28T15:20:42.436474-03:00",
+      "last_sent": "2026-12-29T09:30:21.334784-03:00",
       "signature": {
-        "description_sha256": "66aaefc3df584dda11d1ffaa0be5c86023431b14ac2cfb0ac4824ed74c5216ef",
+        "description_sha256": "62778d03287db34e8c0823b28318077a1b7c2f6be2d7bee9101417f02d77c5fd",
         "end": "2026-12-31T02:50:00+00:00",
-        "level": "attention_notice",
+        "level": "high_risk",
         "region": "norte",
         "start": "2026-12-30T18:00:00+00:00",
         "types": [
