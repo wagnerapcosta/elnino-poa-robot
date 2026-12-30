@@ -33,9 +33,9 @@
     },
     "municipal:1": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "humaitá/navegantes",
@@ -61,9 +61,9 @@
     },
     "municipal:14": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "eixo baltazar",
@@ -75,9 +75,9 @@
     },
     "municipal:16": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "centro",
@@ -89,9 +89,9 @@
     },
     "municipal:17": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "ilhas",
@@ -103,9 +103,9 @@
     },
     "municipal:2": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "noroeste",
@@ -117,9 +117,9 @@
     },
     "municipal:3": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "leste",
@@ -131,9 +131,9 @@
     },
     "municipal:5": {
       "active": true,
-      "last_sent": "2026-12-30T10:20:15.610505-03:00",
+      "last_sent": "2026-12-30T11:00:30.192814-03:00",
       "signature": {
-        "description_sha256": "afc9cb4613428f7504e822382809aa7836b1074f2ba304257f1ef1b7be185e7d",
+        "description_sha256": "35fb7ccb5870dd21f46c3aa139af7320e99b33e0fb3c50fab2feafafc81e205d",
         "end": "2026-12-31T02:50:00+00:00",
         "level": "very_high_risk",
         "region": "norte",
